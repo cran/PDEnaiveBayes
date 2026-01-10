@@ -2,7 +2,7 @@
 \alias{Predict_naiveBayes}
 \title{Predict_naiveBayes}
 \description{
-Predict classification with naive Bayes model.
+Predict classification with naive Bayes model [Stier et al., 2026].
 }
 \usage{
 Predict_naiveBayes(Data, Model, \dots)
@@ -69,3 +69,8 @@ table(Cls[indtest],res$ClsTest)
 \concept{Pareto Law}
 \concept{Kernel Density Estimation}
 \concept{Bayesian Classifier}
+
+\references{
+
+[Stier et al., 2026]	Stier, Q.,Hoffmann, J. & Thrun, M. C.: Classifying with the Fine Structure of Distributions: Leveraging Distributional Information for Robust and Plausible Naïve Bayes, Machine Learning and Knowledge Extraction (MAKE), Vol. 8(1), 13, doi 10.3390/make8010013, MDPI, 2026. 
+}

@@ -2,7 +2,7 @@
 \alias{predict.PDEbayes}
 \title{predict.PDEbayes}
 \description{
-Predict a classification with the Pareto Density estimated naive Bayes model
+Predict a classification with the Pareto Density estimated naive Bayes model [Stier et al., 2026]	.
 (PDENB).
 }
 \usage{
@@ -60,3 +60,7 @@ table(Cls[indtest],ClsTest)
 \concept{Pareto Law}
 \concept{Kernel Density Estimation}
 \concept{Bayesian Classifier}
+\references{
+
+[Stier et al., 2026]	Stier, Q.,Hoffmann, J. & Thrun, M. C.: Classifying with the Fine Structure of Distributions: Leveraging Distributional Information for Robust and Plausible Naïve Bayes, Machine Learning and Knowledge Extraction (MAKE), Vol. 8(1), 13, doi 10.3390/make8010013, MDPI, 2026. 
+}
